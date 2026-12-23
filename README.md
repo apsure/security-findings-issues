@@ -31,7 +31,7 @@ activity at all, which is what keeps the label worth reading.
 ## Usage
 
 ```yaml
-- uses: ten-thousand-hammers/security-findings-issues@v1
+- uses: apsure/security-findings-issues@main
   with:
     findings: ${{ runner.temp }}/findings.jsonl
     token: ${{ secrets.GITHUB_TOKEN }}
@@ -115,7 +115,7 @@ Emit a `scan/<name>` finding when a scan cannot complete, and pass
 `close-resolved: false` on that run:
 
 ```yaml
-- uses: ten-thousand-hammers/security-findings-issues@v1
+- uses: apsure/security-findings-issues@main
   with:
     findings: ${{ runner.temp }}/findings.jsonl
     token: ${{ secrets.GITHUB_TOKEN }}
